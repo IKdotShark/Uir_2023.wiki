@@ -1,7 +1,7 @@
 # Ru description
 Сделать программу поиска в записной книжке по имени и номеру телефона, при этом, свзяав с этим взаимотношения людей.
 
-## Схема данных. 
+## Схема данных
 
 <p aligan=Center>
 
@@ -34,16 +34,16 @@ class User:
 
 ```
 
-### Конструктор класса `__init__`:
+### Конструктор класса `__init__`
 * `def __init__(self, name, profession, phone_number, friends=[])`: Определение конструктора класса. Этот метод вызывается при создании нового объекта класса. `self` - это ссылка на сам объект, а `name`, `profession`, `phone_number` и `friends` - это параметры, которые передаются при создании объекта.
 
-### Метод `add_friend`:
+### Метод `add_friend`
 * `def add_friend(self, friend)`: Определение метода add_friend, который добавляет друга к списку друзей объекта.
 * `self.friends.append(friend)`: Добавление друга к списку друзей текущего объекта.
 
 Сделано для расширения возможностей в будущем, если потребуется.
 
-### Метод `__str__`:
+### Метод `__str__`
 * `def __str__(self)`: Определение метода `__str__`, который возвращает строковое представление объекта, используемое при вызове функции `str()`.
 * `return f"{self.name} ({self.profession}): {self.phone_number}, friends: {', '.join(self.friends)}"`: Возвращается строка, содержащая информацию об имени, профессии, номере телефона и списке друзей объекта. Метод `join` используется для объединения элементов списка friends в строку, разделенную запятой.
 
@@ -62,7 +62,7 @@ class User:
 # Eng description
 Make a program to search in the address book by name and phone number, while establishing relationships between people.
 
-## Data Schema.
+## Data Schema
 <p aligan=Center>
 
 ![diagram](https://media.discordapp.net/attachments/1180577726848041000/1180579095571083364/image.png?ex=657deef6&is=656b79f6&hm=e7312240afa717c9abcc1a8069cea2ac595f85a4415c9b6dacc8d5a20b353a1e&=&format=webp&quality=lossless&width=900&height=676)
@@ -92,15 +92,15 @@ class User:
         return f"{self.name} ({self.profession}): {self.phone_number}, friends: {', '.join(self.friends)}"
 ```
 
-### Class Constructor `__init__`:
+### Class Constructor `__init__`
 * `def __init__(self, name, profession, phone_number, friends=[])`: Definition of the class constructor. This method is called when creating a new object of the class. self is a reference to the object `itself`, and `name`, `profession`, `phone_number`, and friends are parameters passed when creating the object.
 
-### `add_friend` Method:
+### `add_friend` Method
 * `def add_friend(self, friend)`: Definition of the add_friend method, which adds a friend to the object's list of friends.
 * `self.friends.append(friend)`: Adding a friend to the list of friends of the current object.
 This is done to extend capabilities in the future if needed.
 
-### `__str__` Method:
+### `__str__` Method
 * `def __str__(self)`: Definition of the `__str__` method, which returns a string representation of the object, used when calling the `str()` function.
 * `return f"{self.name} ({self.profession}): {self.phone_number}`, friends: `{', '.join(self.friends)}"`: A string is returned containing information about the name, profession, phone number, and list of friends of the object. The join method is used to concatenate elements of the friends list into a string separated by commas.
 
